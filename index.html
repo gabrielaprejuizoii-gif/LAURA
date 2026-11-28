@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>English in Real Life – Laura</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAFAF8;--bg2:#F4F1ED;--pink:#F5DCE8;--rose:#E7A4BD;--fu:#C72C78;--tx:#29252A;--gr:#E8E5E2;--ok:#2f7d4f;--okbg:#e3f3ea;--bad:#a63a2b;--badbg:#fbe9e5;--card:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:18px/1.6 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;margin:.2em 0 .4em}
+h1{font-size:clamp(2.2rem,7vw,4rem)}h2{font-size:clamp(1.6rem,4vw,2.3rem)}h3{font-size:1.2rem}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--gr);padding:.6rem 1rem}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+.bar{height:6px;background:var(--gr);border-radius:9px;overflow:hidden;margin-bottom:.5rem}
+.bar i{display:block;height:100%;width:0;background:var(--fu);transition:width .4s}
+nav{display:flex;gap:.4rem;overflow-x:auto}
+nav button{flex:none;border:1px solid var(--gr);background:var(--card);color:var(--tx);border-radius:99px;padding:.3rem .8rem;font:600 .8rem Figtree,sans-serif;cursor:pointer}
+nav button[aria-current=true]{background:var(--fu);border-color:var(--fu);color:#fff}
+main{max-width:860px;margin:0 auto;padding:1rem 1rem 7rem}
+.st{display:none}.st.on{display:block;animation:in .35s}
+@keyframes in{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.st.on{animation:none}.bar i{transition:none}}
+.cover{border-radius:22px;padding:2rem 1.5rem;margin-bottom:1.2rem;background:linear-gradient(135deg,var(--pink),var(--bg2));border:1px solid var(--gr)}
+.cover p{margin:.2rem 0;max-width:34em}
+.tag{display:inline-block;background:var(--fu);color:#fff;border-radius:99px;padding:.1rem .7rem;font-size:.8rem;font-weight:700}
+.card{background:var(--card);border:1px solid var(--gr);border-radius:16px;padding:1rem 1.2rem;margin:.8rem 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:.8rem}
+.bub{background:var(--pink);border-radius:18px 18px 18px 4px;padding:.6rem 1rem;margin:.4rem 0;display:inline-block;color:var(--tx)}
+.bub.r{background:var(--bg2);border-radius:18px 18px 4px 18px;float:none}
+.q{background:var(--card);border:1px solid var(--gr);border-radius:16px;padding:1rem 1.2rem;margin:.8rem 0}
+.q.done{border-color:var(--ok)}
+.o{display:flex;flex-wrap:wrap;gap:.5rem;margin:.5rem 0}
+button.opt,button.btn,button.sm{font:600 1rem Figtree,sans-serif;border-radius:12px;border:2px solid var(--gr);background:var(--bg);color:var(--tx);padding:.55rem .9rem;cursor:pointer}
+button.opt:hover,button.sm:hover{border-color:var(--rose)}
+button.btn{background:var(--fu);border-color:var(--fu);color:#fff}
+button.sm{font-size:.85rem;padding:.3rem .7rem}
+button.opt.ok{background:var(--okbg);border-color:var(--ok)}button.opt.no{background:var(--badbg);border-color:var(--bad)}
+button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--fu);outline-offset:2px}
+.fb{min-height:1.2em;margin:.3rem 0 0;font-size:.95rem}.fb.ok{color:var(--ok)}.fb.no{color:var(--bad)}
+table{border-collapse:collapse;width:100%;font-size:.95rem}td,th{border-bottom:1px solid var(--gr);padding:.5rem;text-align:left;vertical-align:top}
+.w1{color:var(--fu);font-weight:700}.w2{background:var(--pink);border-radius:6px;padding:0 .3rem}
+input[type=text],textarea{width:100%;font:1rem Figtree,sans-serif;padding:.6rem;border-radius:10px;border:2px solid var(--gr);background:var(--bg);color:var(--tx)}
+.pt{color:var(--fu);font-size:.9rem}.note{background:var(--bg2);border-left:4px solid var(--rose);padding:.6rem 1rem;border-radius:8px;font-size:.92rem}
+.fc{perspective:900px;height:210px;margin:1rem 0}
+.fci{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d;cursor:pointer;border:0;background:none;padding:0;font:inherit;color:inherit;text-align:center}
+.fci.flip{transform:rotateY(180deg)}
+.fci>div{position:absolute;inset:0;backface-visibility:hidden;border-radius:20px;border:1px solid var(--gr);display:flex;flex-direction:column;justify-content:center;align-items:center;padding:1rem;background:var(--card)}
+.fci .bk{transform:rotateY(180deg);background:var(--pink)}
+.fc big{font:700 1.6rem Fraunces,Georgia,serif}
+.foot{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:space-between;gap:.5rem;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid var(--gr);z-index:5}
+#hb{position:fixed;right:1rem;bottom:calc(4.8rem + env(safe-area-inset-bottom,0px));z-index:8;border-radius:99px;border:0;background:var(--fu);color:#fff;font:700 1rem Figtree,sans-serif;padding:.7rem 1.1rem;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+#hp{position:fixed;right:1rem;bottom:calc(8.4rem + env(safe-area-inset-bottom,0px));width:min(360px,calc(100vw - 2rem));max-height:55vh;overflow:auto;z-index:8;background:var(--card);border:2px solid var(--fu);border-radius:18px;padding:1rem 1.2rem;display:none}
+#hp.on{display:block}
+.teach{display:none}.teach.on{display:block}
+.hide{display:none}
+.sm.act{background:var(--fu);border-color:var(--fu);color:#fff}
+</style>
+</head>
+<body>
+<header>
+<div class="bar" role="progressbar" aria-label="Progresso da aula" aria-valuemin="0" aria-valuemax="100"><i id="pb"></i></div>
+<nav id="nav" aria-label="Etapas da aula"></nav>
+</header>
+<main id="main">
+
+<section class="st" data-n="Warm-up" data-t="Aquecimento · 5 min">
+<div class="cover"><span class="tag">Laura’s lesson</span>
+<h1>English in Real Life</h1>
+<p>From your favorite shows to everyday conversations.</p>
+<p><b>Have you ever heard an English expression in a TV show and wondered what it meant?</b> Let’s guess!</p></div>
+<div id="q-warm"></div>
+</section>
+
+<section class="st" data-n="Screen" data-t="Da tela para a vida · 7 min">
+<div class="cover"><span class="tag">From the screen</span><h2>Expressions you hear in your shows</h2>
+<p>Look at the six expressions. Click 🔊 and listen. Which word is in all of them?</p></div>
+<div class="note">Importante: as falas abaixo são <b>exemplos originais</b> (original teaching examples), inspirados no tipo de cena de cada obra. Não são citações literais. Falas literais só entram na aula quando verificadas em transcrição ou legenda oficial (veja a Teacher’s view).</div>
+<div class="grid" id="cards"></div>
+</section>
+
+<section class="st" data-n="Daily phrases" data-t="Frases do dia a dia">
+<div class="cover"><span class="tag">Everyday English</span><h2>Phrases you can use today</h2><p>Choose a topic. Listen. Read aloud. Try one phrase every day.</p></div>
+<div class="o" id="dtabs"></div>
+<div class="grid" id="dlist"></div>
+</section>
+
+<section class="st" data-n="Grammar" data-t="Gramática · 8 min">
+<div class="cover"><span class="tag">Let’s Figure It Out!</span><h2>One little word: <span class="w1">GET</span></h2><p>Read the three lines. What is the same? What is different?</p></div>
+<div class="card">
+<p><span class="bub">I <span class="w1">get</span> it.</span> <span class="bub">I don’t <span class="w1">get</span> it.</span> <span class="bub">I <span class="w1">got</span> it!</span></p>
+<p><b>Which word repeats?</b></p>
+<input type="text" id="gin" aria-label="Which word repeats?" placeholder="Type the word…">
+<p><button class="btn" id="gck">Check</button> <button class="sm" id="gh">💡 Dica</button></p><p class="fb" id="gfb"></p>
+</div>
+<div id="gre" class="hide">
+<div class="card"><h3>The pattern</h3>
+<table><tr><th>Expression</th><th>Meaning</th><th>Situation</th></tr>
+<tr><td><span class="w1">I get it.</span></td><td>Eu entendo.</td><td>Someone explains. Now it’s clear.</td></tr>
+<tr><td><span class="w1">I don’t get it.</span></td><td>Não entendo.</td><td>You are confused.</td></tr>
+<tr><td><span class="w1">I got it!</span></td><td>Entendi! / Deixa comigo!</td><td>Understood, or “I’ll handle it”.</td></tr>
+<tr><td><span class="w1">Get to the point.</span></td><td>Vá direto ao ponto.</td><td>Someone talks too long.</td></tr>
+<tr><td><span class="w1">Let’s get started.</span></td><td>Vamos começar.</td><td>Time to begin.</td></tr></table></div>
+<div class="card"><h3>Ideia central</h3><p><span class="w2">GET</span> = <b>chegar a / alcançar</b> algo. Na cabeça: você “chega” à ideia (<i>I get it</i>), ao assunto (<i>get to the point</i>) ou ao começo (<i>get started</i>).</p>
+<p><b>Estrutura:</b> <span class="w2">I</span> + <span class="w1">get/got</span> + <span class="w2">it</span> · negativo: <span class="w2">I don’t</span> + <span class="w1">get</span> + <span class="w2">it</span> (depois de <i>don’t</i>, sempre <b>get</b>).</p>
+<p class="pt">Erros comuns: ✗ “I no get it” → ✓ “I don’t get it”. ✗ “I have it” (para “entendi”) → ✓ “I get it”. ✗ “I don’t got it” → ✓ “I don’t get it”.</p></div></div>
+</section>
+
+<section class="st" data-n="Lab" data-t="Expression Lab · 7 min">
+<div class="cover"><span class="tag">Expression Lab</span><h2>Which one sounds natural?</h2><p>Read the situation. Choose the best expression.</p></div>
+<div id="q-lab"></div>
+</section>
+
+<section class="st" data-n="Practice" data-t="Prática · 8 min">
+<div class="cover"><span class="tag">What Would You Say?</span><h2>Finish the dialogue</h2><p>Wrong answer? Try again. Use 💡 if you need help.</p></div>
+<div id="q-pr"></div>
+</section>
+
+<section class="st" data-n="Speaking" data-t="Fala · 7 min">
+<div class="cover"><span class="tag">Now, YOU Say It!</span><h2>Your turn</h2><p>Choose an option or write your own short answer. Then click 🔊 and read it aloud.</p></div>
+<div id="sp"></div>
+<div class="note">Gravação de áudio não está disponível nesta página. Alternativa: clique em 🔊 para ouvir a frase e depois leia em voz alta, duas vezes. Cuidado com o “t” de <i>got it</i>: no inglês americano soa quase como “gárit”.</div>
+</section>
+
+<section class="st" data-n="Exit" data-t="Saída · 3 min">
+<div class="cover"><span class="tag">Exit ticket</span><h2>Keep It in Your Memory!</h2><p>Click the card to see the answer. Then tell us how it went.</p></div>
+<div id="fcw"></div>
+<p id="fcs" role="status"></p>
+</section>
+
+<section class="st" data-n="Homework" data-t="Lição de casa · 10–15 min">
+<div class="cover"><span class="tag">Homework</span><h2>English Outside the Classroom</h2></div>
+<div class="card"><h3>Part A · Expression diary</h3>
+<p class="pt">Escolha 3 expressões. Escreva: expression / meaning / situation.</p>
+<div id="ha"></div></div>
+<div class="card"><h3>Part B · Personal sentences</h3>
+<p>Model: <i>I don’t get the end of Fleabag.</i></p>
+<input type="text" aria-label="Sentence 1" placeholder="1."><br><br><input type="text" aria-label="Sentence 2" placeholder="2."><br><br><input type="text" aria-label="Sentence 3" placeholder="3."></div>
+<div class="card"><h3>Part C · Media challenge</h3>
+<p class="pt">Assista a um trecho curto (1–2 min) de uma série ou filme de que você gosta.</p>
+<input type="text" aria-label="Expression" placeholder="Expression I heard:"><br><br>
+<input type="text" aria-label="Meaning" placeholder="I think it means… (pode ser em português)"><br><br>
+<input type="text" aria-label="Context" placeholder="Where / who / what happened:"></div>
+<p><button class="btn" id="hcopy">Copy my answers</button> <span id="hmsg" role="status"></span></p>
+</section>
+
+<section class="st" data-n="Teacher" data-t="Teacher’s view">
+<div class="cover"><span class="tag">Teacher’s view</span><h2>For the teacher</h2></div>
+<button class="btn" id="tt" aria-expanded="false">Open / close teacher notes</button>
+<div class="teach" id="tv">
+<div class="card"><h3>Objectives</h3><p>Laura recognizes and uses 5 GET expressions (understanding, handling, reaching a point/start) in short exchanges.</p></div>
+<div class="card"><h3>Sources: honest note</h3><p>The scene cards are <b>original teaching examples</b>. No line is attributed to a production because none was verified against a transcript here. To add authentic lines: find the exact line on an official subtitle/transcript, note season/episode/time, keep ≤ 10 words, and link an official clip. Good candidates to check: Brooklyn Nine-Nine, Grey’s Anatomy, This Is Us, Fleabag (“I get it” / “Get to the point” are very common phrases).</p></div>
+<div class="card"><h3>Expected answers</h3><p>Warm-up: all first options. Lab: I get it / don’t get / I got it / Get / “I don’t get it.” Practice: don’t get · I get it · I got it · Get to the point · get started. Grammar word: <b>get</b>.</p></div>
+<div class="card"><h3>Common mistakes (BR)</h3><p>“I no get” · “I don’t got” · “I have it” for “entendi” · “Get at the point” · confusing <i>I got it</i> (past form, present result) with a real past event.</p></div>
+<div class="card"><h3>Pronunciation</h3><p>get /ɡɛt/ · got /ɡɑt/ → “I got it” = “I gah-dit” (flap t) · “Don’t you get it?” keep the final t light.</p></div>
+<div class="card"><h3>Follow-up questions</h3><p>Do you get this scene? / What don’t you get about this book? / Can you get to the point in one sentence?</p></div>
+<div class="card"><h3>Alternative explanations</h3><p>Use gestures: touch head (get it), hand up (I got it), arrow forward (get to the point). Contrast with Portuguese “pegar”, which is not the same idea here.</p></div>
+<div class="card"><h3>Timing &amp; homework</h3><p>5 / 7 / 8 / 7 / 8 / 7 / 3 min. Homework: accept any 3 true GET sentences; Part C needs only expression + rough meaning.</p></div>
+</div></section>
+</main>
+
+<div id="hp" role="dialog" aria-label="Ajuda em português"><h3 id="hh"></h3><p id="ht"></p></div>
+<button id="hb" aria-expanded="false" aria-controls="hp">❓ Ajuda</button>
+<div class="foot"><button class="btn" id="pv">← Back</button><button class="btn" id="nx">Next →</button></div>
+
+<script>
+var $=function(s){return document.querySelector(s)},secs=[].slice.call(document.querySelectorAll(".st")),cur=0;
+var HELP=[
+"Você vai adivinhar o significado de 4 expressões vistas em séries. Escolha uma opção; se errar, tente de novo. Não é prova: é para despertar a curiosidade.",
+"Aqui estão 6 expressões do dia a dia. Clique em 🔊 para ouvir em inglês americano e em “Meaning” para ver a tradução. Tente notar qual palavra aparece em todas.",
+"Aqui há frases do dia a dia de várias situações, não só com GET. Escolha um tema, clique em 🔊 para ouvir a frase e o exemplo, e leia em voz alta. Tente usar uma frase por dia.",
+"Responda qual palavra se repete (dica: aparece na caixa 💡). Depois você verá a explicação em português: GET significa “chegar a” algo, e muda de sentido conforme a expressão.",
+"Leia a situação e escolha a expressão mais natural. Ao acertar ou errar, você recebe uma explicação curta. Pode tentar quantas vezes quiser.",
+"Complete cada diálogo. Use o botão 💡 Dica se travar. Todas as respostas usam a família GET.",
+"Escolha uma frase pronta ou escreva a sua (curta!). Clique em 🔊 para ouvir e depois leia em voz alta. A página não grava sua voz.",
+"Clique no cartão para virar e ver a resposta. Depois marque “I know it” ou “Review” para acompanhar o que precisa rever.",
+"Três partes curtas: diário de expressões, frases pessoais e um desafio com um trecho de série. Use “Copy my answers” para copiar tudo e enviar à professora. Leva de 10 a 15 minutos.",
+"Área da professora. Clique no botão para abrir ou fechar as notas (objetivos, respostas esperadas, erros comuns, pronúncia)."];
+function say(t){try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t);u.lang="en-US";u.rate=.85;speechSynthesis.speak(u)}catch(e){}}
+document.addEventListener("click",function(e){var s=e.target.closest("[data-say]");if(s)say(s.dataset.say)});
+function go(i){cur=Math.max(0,Math.min(secs.length-1,i));secs.forEach(function(s,k){s.classList.toggle("on",k===cur)});
+[].forEach.call($("#nav").children,function(b,k){b.setAttribute("aria-current",k===cur)});
+var p=Math.round(cur/(secs.length-1)*100);$("#pb").style.width=p+"%";$(".bar").setAttribute("aria-valuenow",p);
+$("#hh").textContent="Ajuda · "+secs[cur].dataset.t;$("#ht").textContent=HELP[cur];
+$("#pv").style.visibility=cur?"visible":"hidden";$("#nx").style.visibility=cur<secs.length-1?"visible":"hidden";scrollTo(0,0)}
+secs.forEach(function(s,k){var b=document.createElement("button");b.textContent=s.dataset.n;b.onclick=function(){go(k)};$("#nav").appendChild(b)});
+$("#pv").onclick=function(){go(cur-1)};$("#nx").onclick=function(){go(cur+1)};
+$("#hb").onclick=function(){var o=$("#hp").classList.toggle("on");$("#hb").setAttribute("aria-expanded",o);$("#hb").textContent=o?"✕ Fechar":"❓ Ajuda"};
+document.addEventListener("keydown",function(e){if(/INPUT|TEXTAREA/.test(e.target.tagName))return;if(e.key==="ArrowRight")go(cur+1);if(e.key==="ArrowLeft")go(cur-1);if(e.key==="Escape"&&$("#hp").classList.contains("on"))$("#hb").click()});
+
+function quiz(id,items){var h="";items.forEach(function(it,i){h+='<div class="q" id="'+id+i+'">'+(it.c?'<p class="pt">'+it.c+'</p>':"")+(it.d||"")+'<p><b>'+it.q+'</b></p><div class="o">'+it.o.map(function(o,j){return'<button class="opt" data-i="'+i+'" data-j="'+j+'">'+o+'</button>'}).join("")+'</div><button class="sm" data-h="'+i+'">💡 Dica</button><p class="fb" role="status"></p></div>'});
+var el=$("#"+id.replace("q-","q-"));el.innerHTML=h;
+el.onclick=function(e){var b=e.target.closest("button");if(!b)return;var box=b.closest(".q"),fb=box.querySelector(".fb");
+if(b.dataset.h!==undefined){fb.className="fb";fb.textContent="💡 "+items[b.dataset.h].h;return}
+if(b.dataset.j===undefined)return;var it=items[b.dataset.i];
+if(+b.dataset.j===it.a){b.classList.add("ok");box.classList.add("done");fb.className="fb ok";fb.textContent="✓ "+it.f}
+else{b.classList.add("no");fb.className="fb no";fb.textContent="Quase! Tente de novo. "+it.w}}}
+quiz("q-warm",[
+{q:"“I get it.” means…",c:"Your friend explains a hard episode. You say: “Oh, I get it!”",o:["Eu entendi.","Eu recebi.","Eu esqueci."],a:0,h:"Pense: a explicação ficou clara.",f:"Isso! “Get it” aqui é entender.",w:"A situação é uma explicação."},
+{q:"“No way!” means…",c:"Friend: “I got tickets for BTS!” You: “No way!”",o:["Surpresa: Não acredito!","Vá embora.","Não há caminho."],a:0,h:"Você ficou feliz e surpresa.",f:"Isso! É surpresa, como “Não acredito!”.",w:"Não é sobre caminho."},
+{q:"“Never mind.” means…",c:"“What time is it? … Never mind, I see it.”",o:["Deixa pra lá.","Nunca se importe.","Que horas são?"],a:0,h:"A pessoa não precisa mais da resposta.",f:"Isso! “Never mind” = deixa pra lá.",w:"Não é tradução palavra por palavra."},
+{q:"“Come on!” means…",c:"“I don’t want to go.” “Come on! It’s fun.”",o:["Vamos lá! / Qual é!","Venha aqui.","Entre."],a:0,h:"Você está incentivando o amigo.",f:"Isso! Pode incentivar ou mostrar impaciência.",w:"Aqui é incentivo."}]);
+quiz("q-lab",[
+{c:"Friend explains the Lord of the Rings map. Now it is clear.",q:"What do you say?",o:["I get it, thanks!","I have it.","I am get it."],a:0,h:"Entender = get it.",f:"“I get it” = entendi. Natural e curto.",w:"“I have it” não quer dizer entender."},
+{c:"A math question is confusing.",q:"Choose:",o:["I no get it.","I don’t get it.","I don’t got it."],a:1,h:"Negativo: don’t + get.",f:"Depois de “don’t”, use “get”.",w:"Falta “don’t” ou o verbo está errado."},
+{c:"Friend: “Can you open the door?” You are next to it.",q:"Best answer?",o:["I got it!","I don’t get it.","Get to the point."],a:0,h:"Você vai resolver.",f:"“I got it!” também é “deixa comigo”.",w:"Você não está confusa."},
+{c:"Your friend talks for ten minutes about one scene.",q:"Best answer?",o:["Take to the point, please.","Get to the point, please.","Go the point, please."],a:1,h:"Duas palavras: get + to.",f:"“Get to the point” = vá direto ao ponto. Um pouco direto: use “please”.",w:"O verbo certo é get."},
+{c:"Class starts. Everyone is ready.",q:"What does the teacher say?",o:["Let’s get started.","Let’s getting start.","We get start."],a:0,h:"Let’s + get + started.",f:"Let’s get started = vamos começar.",w:"Estrutura: Let’s get started."}]);
+quiz("q-pr",[
+{c:"TV show",d:'<span class="bub">A: The girl is the sister, but also the doctor…</span><br><span class="bub r">B: Wait… ______!</span>',q:"B says:",o:["I don’t get it.","I don’t have it.","I get no."],a:0,h:"B está confusa.",f:"I don’t get it = não entendi.",w:"Use don’t + get."},
+{c:"Book",d:'<span class="bub">A: The ending is about saying goodbye.</span><br><span class="bub r">B: Oh, ______! It’s sad.</span>',q:"B says:",o:["I get it","I got no","I take it"],a:0,h:"B agora entendeu.",f:"I get it = entendi, e sentiu o tema.",w:"Pense em entender."},
+{c:"University",d:'<span class="bub">A: Can you carry my books?</span><br><span class="bub r">B: Sure. ______!</span>',q:"B says:",o:["I got it!","I don’t get it!","Never get!"],a:0,h:"Você ajuda.",f:"I got it! = deixa comigo.",w:"B quer ajudar."},
+{c:"Movie night",d:'<span class="bub">A: So there is a cat, and a bridge, and my cousin…</span><br><span class="bub r">B: Please, ______.</span>',q:"B says:",o:["get to the point","get at the cat","go the point"],a:0,h:"A fala demais.",f:"Get to the point, please.",w:"Expressão: get to the point."},
+{c:"At home",d:'<span class="bub">A: Dinner is at seven. We need to start.</span><br><span class="bub r">B: OK. ______.</span>',q:"B says:",o:["Let’s get started.","Let’s make started.","Let’s going."],a:0,h:"Vamos começar.",f:"Let’s get started.",w:"Let’s + get started."}]);
+
+var CARDS=[["I get it.","Eu entendo.","Someone explains. Now it’s clear.","Grey’s Anatomy-style: two doctors in a hallway.","neutral"],["I don’t get it.","Não entendo.","You are confused.","Fleabag-style: a joke you don’t understand.","informal"],["I got it!","Entendi! / Deixa comigo!","You answer or you help.","Brooklyn Nine-Nine-style: a case at the office.","informal"],["Get to the point.","Vá direto ao ponto.","Someone talks too long.","This Is Us-style: a long family story.","informal"],["Let’s get started.","Vamos começar.","Time to begin.","Lord of the Rings-style: a trip begins.","neutral"],["I got it.  (listen)","Eu consegui.","You got something: a ticket, a call.","Spirited Away-style: a new job, a new day.","neutral"]];
+CARDS[5]=["I got a ticket.","Eu consegui um ingresso.","You receive or find something.","Spirited Away-style: a girl receives a key.","neutral"];
+var EX=[["A: First you open the file, then you click here. B: Oh, <b>I get it</b>!","Teacher: Do you understand? Student: Yes, <b>I get it</b>."],["A: Why is this funny? B: Sorry, <b>I don’t get it</b>.","<b>I don’t get</b> this question. Can you help me?"],["A: Can you answer the phone? B: Sure, <b>I got it</b>!","A: The meeting is at 3. B: Okay, <b>I got it</b>. (entendi)"],["A: So, my cousin, and the bridge, and then… B: Please, <b>get to the point</b>.","Your answer is long. <b>Get to the point</b>, Laura!"],["Everybody is here. <b>Let’s get started</b>.","A: Ready? B: Yes. <b>Let’s get started</b>!"],["<b>I got a ticket</b> for the concert! (consegui)","<b>I got a message</b> from my friend. (recebi)"]];
+$("#cards").innerHTML=CARDS.map(function(c,i){return'<div class="card"><span class="tag">'+c[3].split("-")[0]+'</span><h3>'+c[0]+'</h3><p class="pt"><small>Original teaching example · '+c[4]+'</small></p><div class="note"><b>Examples:</b><br>'+EX[i].join('<br>')+'</div><button class="sm" data-say="'+c[0]+'">🔊 Listen</button> <button class="sm" onclick="this.nextElementSibling.hidden=!this.nextElementSibling.hidden">Meaning</button><p hidden><b>'+c[1]+'</b><br>'+c[2]+'</p></div>'}).join("");
+
+$("#gh").onclick=function(){$("#gfb").className="fb";$("#gfb").textContent="💡 Tem 3 letras e começa com G."};
+$("#gck").onclick=function(){var v=$("#gin").value.trim().toLowerCase();if(v==="get"||v==="got"){$("#gfb").className="fb ok";$("#gfb").textContent="✓ Yes! GET (get / got). Veja o padrão abaixo.";$("#gre").classList.remove("hide")}else{$("#gfb").className="fb no";$("#gfb").textContent="Quase! Olhe de novo as três frases."}};
+$("#gin").onkeydown=function(e){if(e.key==="Enter")$("#gck").click()};
+
+var SIT=[{t:"A friend explains a complicated episode.",o:["I get it.","I don’t get it.","Get to the point."],s:"I … "},{t:"Someone asks: “What do you think of the book?”",o:["I don’t get it.","I get it. It’s sad.","I got it."],s:"I … the book because …"},{t:"A friend tells you a surprising story.",o:["No way!","I get it.","Get to the point."],s:"No way! / Wait, I don’t … "}];
+$("#sp").innerHTML=SIT.map(function(s,i){return'<div class="card"><h3>Situation '+(i+1)+'</h3><p>'+s.t+'</p><div class="o">'+s.o.map(function(o){return'<button class="sm" data-fill="'+i+'" data-v="'+o+'">'+o+'</button>'}).join("")+'</div><textarea rows="2" id="sa'+i+'" aria-label="Your answer '+i+'" placeholder="Start: '+s.s+'"></textarea><p><button class="btn" data-ck="'+i+'">Check</button> <button class="sm" data-sp="'+i+'">🔊 Listen &amp; read aloud</button></p><p class="fb" id="sf'+i+'" role="status"></p></div>'}).join("");
+$("#sp").onclick=function(e){var b=e.target.closest("button");if(!b)return;
+if(b.dataset.fill)$("#sa"+b.dataset.fill).value=b.dataset.v;
+if(b.dataset.sp!==undefined)say($("#sa"+b.dataset.sp).value||"I get it.");
+if(b.dataset.ck!==undefined){var v=$("#sa"+b.dataset.ck).value.trim(),f=$("#sf"+b.dataset.ck);if(!v){f.className="fb no";f.textContent="Write a short answer first.";return}
+if(/\b(get|got|no way)\b/i.test(v)){f.className="fb ok";f.textContent="✓ Nice! Short and natural. Now read it aloud."}else{f.className="fb no";f.textContent="Good try! Add one GET expression: I get it / I don’t get it / I got it."}}};
+
+var FC=[["What does “I get it” mean?","Eu entendo.","I get it. Thanks!"],["I don’t ___ it. (Complete)","get — Não entendo.","I don’t get it."],["Someone talks too long. What do you say?","Get to the point.","Please, get to the point."],["“I got it!” can mean…","Entendi! / Deixa comigo!","Can you help? — I got it!"],["Class begins. What do you say?","Let’s get started.","OK, let’s get started."],["Complete: Let’s ___ started.","get","Let’s get started."],["“No way!” means…","Não acredito!","You won? No way!"],["“Never mind.” means…","Deixa pra lá.","What? … Never mind."],["Choose: “I don’t got it” or “I don’t get it”?","I don’t get it.","Depois de don’t, use get."],["“Come on!” means…","Vamos lá! / Qual é!","Come on, it’s fun!"]],fi=0,know={},rev={};
+function fc(){var c=FC[fi];$("#fcw").innerHTML='<div class="fc"><button class="fci" id="fci" aria-label="Flip card"><div><big>'+c[0]+'</big><small>Card '+(fi+1)+'/'+FC.length+'</small></div><div class="bk"><big>'+c[1]+'</big><span>'+c[2]+'</span></div></button></div><p><button class="sm" id="kn">I know it</button> <button class="sm" id="rv">I need to review it</button> <button class="sm" data-say="'+c[2]+'">🔊</button></p>';
+$("#fci").onclick=function(){this.classList.toggle("flip")};
+function nx(){fi=(fi+1)%FC.length;fc()}
+$("#kn").onclick=function(){know[fi]=1;delete rev[fi];st();nx()};$("#rv").onclick=function(){rev[fi]=1;delete know[fi];st();nx()}}
+function st(){$("#fcs").textContent="I know: "+Object.keys(know).length+" · Review: "+Object.keys(rev).length}
+fc();st();
+
+var DP={"Understanding":[["What do you mean?","O que você quer dizer?","What do you mean? I don’t know this word."],["Can you say that again?","Pode repetir?","Sorry, can you say that again?"],["That makes sense.","Faz sentido.","Oh, that makes sense now."],["I have no idea.","Não faço ideia.","Where is the book? I have no idea."],["It depends.","Depende.","Do you like coffee? It depends."],["I’m not sure.","Não tenho certeza.","Is it today? I’m not sure."]],"Reactions":[["No way!","Não acredito!","You met BTS? No way!"],["Are you kidding me?","Você está brincando?","The class is at 7 a.m.? Are you kidding me?"],["I’m just kidding.","Estou só brincando.","I hate pizza. I’m just kidding!"],["That’s so cool!","Que legal!","You have a Pokémon card? That’s so cool!"],["Really?","Sério?","I live in Aracaju. Really?"],["Oh no!","Ai, não!","I forgot my phone. Oh no!"]],"Help and thanks":[["Can you help me?","Você pode me ajudar?","Can you help me with this text?"],["Sorry, I’m late.","Desculpe, estou atrasada.","Sorry, I’m late. The bus was slow."],["No problem.","Sem problema.","Thanks! No problem."],["Take your time.","Sem pressa.","I’m not ready. Take your time."],["Thanks a lot!","Muito obrigada!","You helped me. Thanks a lot!"],["Never mind.","Deixa pra lá.","What’s his name? Never mind, I remember."]],"Plans":[["What are you doing?","O que você está fazendo?","Hi! What are you doing?"],["Do you want to watch a movie?","Quer assistir a um filme?","Do you want to watch a movie tonight?"],["Let’s go!","Vamos!","The class starts now. Let’s go!"],["I’m on my way.","Estou a caminho.","I’m on my way. See you soon!"],["Come on!","Vamos lá! / Qual é!","Come on, it’s a good show!"],["See you later!","Até mais!","Bye, Ana! See you later!"]],"Opinions":[["What do you think?","O que você acha?","I like this song. What do you think?"],["I love it!","Eu adoro!","This poem? I love it!"],["It’s my favorite.","É o meu favorito.","Spirited Away is my favorite."],["I think so.","Acho que sim.","Is it a good book? I think so."],["I don’t think so.","Acho que não.","Is it easy? I don’t think so."],["It’s a little sad.","É um pouco triste.","The ending is a little sad."]]};
+var dk=Object.keys(DP);
+function dr(k){$("#dtabs").innerHTML=dk.map(function(x){return'<button class="sm'+(x===k?' act':'')+'" data-dk="'+x+'">'+x+'</button>'}).join("");
+$("#dlist").innerHTML=DP[k].map(function(p){return'<div class="card"><h3>'+p[0]+' <button class="sm" data-say="'+p[0]+'" aria-label="Listen">🔊</button></h3><p class="pt">'+p[1]+'</p><p><i>'+p[2]+'</i> <button class="sm" data-say="'+p[2]+'" aria-label="Listen to the example">🔊</button></p></div>'}).join("")}
+$("#dtabs").onclick=function(e){var b=e.target.closest("[data-dk]");if(b)dr(b.dataset.dk)};dr(dk[0]);
+var HD=["Expression 1 / meaning / situation","Expression 2 / meaning / situation","Expression 3 / meaning / situation"];
+$("#ha").innerHTML=HD.map(function(h,i){return'<input type="text" aria-label="Diary '+(i+1)+'" placeholder="'+h+'"><br><br>'}).join("");
+$("#hcopy").onclick=function(){var t=[].map.call(document.querySelectorAll("#main section:nth-of-type(9) input"),function(x){return x.placeholder+": "+x.value}).join("\n");
+try{navigator.clipboard.writeText(t).then(function(){$("#hmsg").textContent="Copied! ✓"},function(){$("#hmsg").textContent="Select and copy manually."})}catch(e){$("#hmsg").textContent="Copy not available here."}};
+$("#tt").onclick=function(){var o=$("#tv").classList.toggle("on");$("#tt").setAttribute("aria-expanded",o)};
+go(0);
+</script>
+</body>
+</html>
